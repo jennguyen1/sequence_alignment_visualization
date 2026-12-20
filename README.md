@@ -1,4 +1,4 @@
-# Sequence Alignment Visualization
+# Sequence Alignment Visualization (Deprecated)
 
 ## Check it Out!
 
