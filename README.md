@@ -1,7 +1,7 @@
-# Sequence Alignment Visualization (Deprecated)
+# Sequence Alignment Visualization
 
 ## Check it Out!
-
+(Deprecated)
 <https://jennifernguyen.shinyapps.io/sequence_alignment_visualization/>
 
 ## Quick Summary
